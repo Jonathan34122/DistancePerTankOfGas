@@ -3,13 +3,20 @@
 int main(){
 
   // VARIABLES & DECLARATIONS
-  int gasCapacity = 15;
-  int MPG = 0;
-  int distance = 375; // in miles
+  int gasCapacity; // in gallons
+  int MPG;
+  int distance; // in miles
+
+  // GET USER INPUT
+    std::cout << "Input how many gallons of fuel your vehicle can hold: ";
+    std::cin >> gasCapacity;
+
+    std::cout << "Input how far you will to travel: ";
+    std::cin >> distance;
+
 
   // CALCULATE MPG & PRINT
-  MPG = 375 / 15;
-  std::cout << "You're vehicle gets " << MPG << " miles to the gallon.";
+  MPG = distance / gasCapacity;
+  std::cout << "You're vehicle will get " << MPG << " miles to the gallon.";
 
-    
 }
